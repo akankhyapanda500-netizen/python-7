@@ -1,0 +1,16 @@
+2026-06-28 14:33:33,551 [INFO] Starting book scraper...
+2026-06-28 14:33:33,552 [INFO] Scraping list page 1: http://books.toscrape.com/index.html
+2026-06-28 14:33:33,553 [INFO] Fetching URL: http://books.toscrape.com/index.html
+2026-06-28 14:33:35,206 [INFO] Found 20 books on page 1.
+2026-06-28 14:33:35,206 [INFO] Reached book limit (5). Stopping link collection.
+2026-06-28 14:33:35,206 [INFO] Total books to scrape: 5
+2026-06-28 14:33:35,819 [INFO] Fetching URL: http://books.toscrape.com/catalogue/a-light-in-the-attic_1000/index.html
+2026-06-28 14:33:35,824 [INFO] Fetching URL: http://books.toscrape.com/catalogue/tipping-the-velvet_999/index.html
+2026-06-28 14:33:36,735 [INFO] Fetching URL: http://books.toscrape.com/catalogue/soumission_998/index.html
+2026-06-28 14:33:38,792 [INFO] Fetching URL: http://books.toscrape.com/catalogue/sapiens-a-brief-history-of-humankind_996/index.html
+2026-06-28 14:33:38,797 [INFO] Fetching URL: http://books.toscrape.com/catalogue/sharp-objects_997/index.html
+2026-06-28 14:33:40,387 [INFO] Progress: 5/5 books scraped.
+2026-06-28 14:33:40,424 [INFO] Cleaned and structured 5 records.
+2026-06-28 14:33:40,440 [INFO] Successfully saved data to CSV: C:\Users\Satya\Videos\py project 7\output\books_data.csv
+2026-06-28 14:33:54,646 [INFO] Successfully saved data to Excel: C:\Users\Satya\Videos\py project 7\output\books_data.xlsx
+2026-06-28 14:33:54,646 [INFO] Scraping completed. Data saved successfully.
